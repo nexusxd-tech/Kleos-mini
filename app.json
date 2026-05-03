@@ -1,0 +1,21 @@
+{
+    "name": "kleos-mini",
+    "description": "mini web bot",
+    "logo": "https://ibb.co/mFrkLdFr",
+    "repository": "https://github.com/XdKing2/free-sc-mini",
+    
+    "keywords": [
+    "dev-kleos","kleos"
+    ],
+    
+    "success_url": "/", 
+    "buildpacks": [{ "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest" } ],
+    "env": {      
+      "PORT": {
+        "description": "Port for web app.4000,5000,3000... any!",
+        "value": "5000",
+        "required": false 
+      }
+    }   
+
+}
